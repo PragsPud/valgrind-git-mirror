@@ -299,7 +299,7 @@ static void usage_NORETURN ( int need_help )
 "    --vex-iropt-level=<0..2>               [2]\n"
 "    --vex-iropt-unroll-thresh=<0..400>     [120]\n"
 "    --vex-iropt-fold-expr=no|yes           [yes]\n"
-"    --vex-guest-max-insns=<1..100>         [50]\n"
+"    --vex-guest-max-insns=<1..100>         [60]\n"
 "    --vex-guest-chase=no|yes               [yes]\n"
 "    Precise exception control.  Possible values for 'mode' are as follows\n"
 "      and specify the minimum set of registers guaranteed to be correct\n"

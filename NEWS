@@ -105,6 +105,7 @@ version 13 Ventura (amd64 only).
 530932  DRD asserts in thread_pre_create after a failed thread creation
 531034  drd/tests/pth_mutex_signal fails intermittently because of an output
         race
+531161  Correct the --vex-guest-max-insns default shown by --help-debug
 
 The following bugs have been fixed or resolved.  Note that "n-i-bz"
 stands for "not in bugzilla" -- that is, a bug that was reported to us
