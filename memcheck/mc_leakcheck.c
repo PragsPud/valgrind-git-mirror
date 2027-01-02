@@ -778,8 +778,24 @@ static LeakCheckHeuristic heuristic_reachedness (Addr ptr,
                                                  MC_Chunk *ch, LC_Extra *ex,
                                                  UInt heur_set)
 {
-
    fault_catcher_t prev_catcher;
+
+   /*
+    * Under most circumstances (i.e., our own replacement allocator
+    * for malloc) data will always be word aligned. However, if
+    * the guest is using mempool instrumentation we can no longer
+    * be certain of that.
+    *
+    * Several of the checks below like MC_(is_valid_aligned_word)()
+    * contain asserts like tl_assert(VG_IS_WORD_ALIGNED(a));
+    *
+    * For now return early if ch->data is not word aligned.
+    * This is a restriction that we may want to relax one day.
+    *
+    * See  https://bugs.kde.org/show_bug.cgi?id=531254
+    */
+   if (!VG_IS_WORD_ALIGNED(ch->data))
+       return LchNone;
 
    prev_catcher = VG_(set_fault_catcher)(heuristic_reachedness_fault_catcher);
 

@@ -106,6 +106,8 @@ version 13 Ventura (amd64 only).
 531034  drd/tests/pth_mutex_signal fails intermittently because of an output
         race
 531161  Correct the --vex-guest-max-insns default shown by --help-debug
+531254  Memory pools using blocks that are not word aligned can trigger
+        asserts in the heuristic leak checks
 
 The following bugs have been fixed or resolved.  Note that "n-i-bz"
 stands for "not in bugzilla" -- that is, a bug that was reported to us

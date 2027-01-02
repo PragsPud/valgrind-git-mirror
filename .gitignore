@@ -966,6 +966,7 @@
 /memcheck/tests/mempool
 /memcheck/tests/mempool2
 /memcheck/tests/metadata
+/memcheck/tests/misaligned_pool_heuristic
 /memcheck/tests/mismatches
 /memcheck/tests/mmaptest
 /memcheck/tests/nanoleak

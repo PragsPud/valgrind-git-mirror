@@ -308,6 +308,7 @@ EXTRA_DIST = \
 	mempool.stderr.exp mempool.vgtest \
 	mempool2.stderr.exp mempool2.vgtest \
 	metadata.stderr.exp metadata.stdout.exp metadata.vgtest \
+	misaligned_pool_heuristic.vgtest \
 	mismatches.stderr.exp mismatches.vgtest \
 		mismatches.stderr.exp2 \
 	mismatches_xml.stderr.exp mismatches_xml.vgtest \
@@ -547,6 +548,7 @@ check_PROGRAMS = \
 	memalign_args \
 	memccpy1 memccpy2 \
 	memmem \
+	misaligned_pool_heuristic \
 	mismatches new_override metadata \
 	nanoleak_supp nanoleak2 new_nothrow \
 	noisy_child \

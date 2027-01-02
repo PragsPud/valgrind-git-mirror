@@ -1,0 +1,2 @@
+prog: misaligned_pool_heuristic
+vgopts: -q
